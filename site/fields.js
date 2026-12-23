@@ -103,7 +103,7 @@ export const TYPES = {
       { key: "contractDate", kind: "date", label: "계약일" },
       { key: "weddingDate", kind: "date", label: "예식일" },
       { key: "noticeDate", kind: "date", label: "취소를 알린 날", hint: "아직 알리지 않았다면 알릴 날을 넣어 주세요.", today: true },
-      { key: "prepCost", kind: "money", label: "동의한 계약추진비 (없으면 비워 두세요)", hint: "이미 받은 서비스 가운데 미리 서면으로 안내받아 동의한 금액입니다." },
+      { key: "prepCost", kind: "money", label: "동의한 계약추진비", hint: "없으면 비워 두세요. 이미 받은 서비스 가운데 미리 서면으로 안내받아 동의한 금액입니다." },
     ],
   },
 };
