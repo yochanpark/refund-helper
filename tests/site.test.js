@@ -83,3 +83,11 @@ test("이미 알렸거나 금액이 그대로면 날짜별 안내가 없다", ()
   assert.deepEqual(scheduleOf("lodging", { ...lodging, cancelDate: "2027-08-03" }, "2027-08-01"), []);
   assert.deepEqual(scheduleOf("gym", input, "2026-01-01"), []);
 });
+
+test("업종마다 법령 기준인지 권고 기준인지 표시한다", () => {
+  const labels = Object.fromEntries(Object.entries(TYPES).map(([type, { standing }]) => [type, standing[0]]));
+  assert.deepEqual(labels, {
+    gym: "법령 기준", yoga: "법령 기준", academy: "법령 기준",
+    studycafe: "권고 기준", lodging: "권고 기준", wedding: "권고 기준",
+  });
+});

@@ -87,6 +87,8 @@ td { text-align: right; white-space: nowrap; font-variant-numeric: tabular-nums;
 .schedule small { display: block; color: var(--red); font-size: 0.85rem; }
 .basis { margin: 0; padding-top: 10px; border-top: 1px solid var(--line); color: var(--muted); font-size: 0.9rem; }
 .basis span { white-space: nowrap; }
+.standing { margin: 6px 0 0; color: var(--muted); font-size: 0.9rem; }
+.standing strong { color: var(--ink); }
 #notes { margin: 0; padding-left: 20px; }
 #notes li + li { margin-top: 6px; }
 textarea { width: 100%; padding: 12px; border: 1px solid var(--field-line); border-radius: 8px; color: inherit; font: inherit; line-height: 1.55; resize: vertical; }

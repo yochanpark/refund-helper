@@ -210,6 +210,8 @@ function showResult(input, result) {
     element("tr", {}, element("th", { scope: "row", textContent: label }), element("td", { textContent: won(amount) }))));
   const { name, effective, page } = result.basis;
   $("basis").replaceChildren(`근거: ${name}${page ? ` ${page}쪽` : ""} `, element("span", { textContent: `(${effective} 시행)` }));
+  const [standing, meaning] = TYPES[type].standing;
+  $("standing").replaceChildren(element("strong", { textContent: standing }), ` ${meaning}`);
   $("notes").replaceChildren(...result.notes.map((textContent) => element("li", { textContent })));
 
   showSchedule(input);

@@ -38,26 +38,33 @@ const started = (input) => input.started === true;
 const lodgingNeeds = (key) => (input) =>
   calculateLodging({ ...input, within24h: undefined, holidayEve: undefined }).missing?.includes(key) ?? false;
 
+// 근거의 성격: [표시, 설명]
+const ADVISORY = ["권고 기준", "합의할 때 쓰는 기준이라, 업체가 받아들이지 않으면 이것만으로 강제할 수는 없습니다."];
+
 export const TYPES = {
   gym: {
     label: "헬스장·체육시설",
     calculate: calculateGym,
+    standing: ["법령 기준", "체육시설법 시행령 별표 3의2에도 같은 반환 기준이 있습니다."],
     fields: [fault("폐업, 이전, 시설 고장은 업체 사정입니다. 계약이나 광고와 실제가 다르면 전액 환급 대상이라 이 계산과 다릅니다."), PAID, ...PERIOD_OR_COUNT],
   },
   yoga: {
     label: "요가·필라테스",
     calculate: calculateYoga,
+    standing: ["법령 기준", "방문판매법에 따른 고시입니다. 업체 사정일 때 더하는 위약금 10%만 권장 약관에 있는 내용입니다."],
     fields: [fault("폐업이나 수업 폐강은 업체 사정입니다."), PAID, ...PERIOD_OR_COUNT],
   },
   studycafe: {
     label: "스터디카페",
     calculate: calculateStudycafe,
+    standing: ADVISORY,
     fields: [fault("폐업, 이전, 시설 고장은 업체 사정입니다."), PAID, unit([["period", "기간제"], ["time", "시간제"]]), ...PERIOD, ...TIME],
   },
   academy: {
     label: "학원",
     scope: "내 사정으로 그만둘 때만 계산합니다. 독서실과 녹화된 인터넷 강의는 계산이 달라 다루지 않습니다.",
     calculate: calculateAcademy,
+    standing: ["법령 기준", "학원법 시행령 별표 4에도 같은 반환 기준이 있습니다."],
     fields: [
       { key: "paid", kind: "money", label: "낸 수강료", hint: "여러 달을 냈다면 모두 더한 금액입니다." },
       { key: "started", kind: "choice", label: "수업이 시작됐나요?", options: YES_NO },
@@ -71,6 +78,7 @@ export const TYPES = {
     label: "숙박",
     scope: "내 사정으로 취소할 때만 계산합니다. 태풍 같은 천재지변으로 못 가는 경우는 기준이 다릅니다.",
     calculate: calculateLodging,
+    standing: ADVISORY,
     fields: [
       { key: "total", kind: "money", label: "총 숙박 요금" },
       { key: "paid", kind: "money", label: "지금까지 낸 금액", hint: "예약금만 냈다면 예약금을 넣어 주세요." },
@@ -88,6 +96,7 @@ export const TYPES = {
     label: "예식장",
     scope: "내 사정으로 취소할 때만 계산합니다. 감염병으로 취소하는 경우는 기준이 다릅니다.",
     calculate: calculateWedding,
+    standing: ADVISORY,
     fields: [
       { key: "total", kind: "money", label: "계약서의 총비용", hint: "식사비와 대관료 등을 모두 더한 금액입니다." },
       { key: "deposit", kind: "money", label: "낸 계약금" },
