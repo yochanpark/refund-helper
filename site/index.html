@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <!-- 입력한 내용을 밖으로 보내지 못하게 막는다 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; connect-src 'none'; form-action 'none'">
+  <title>환불·위약금 계산</title>
+  <meta name="description" content="헬스장, 필라테스, 스터디카페, 학원, 숙박, 예식장을 그만두거나 취소할 때 공식 기준으로 환불 금액을 계산합니다.">
+  <link rel="icon" href="icon.svg">
+  <link rel="stylesheet" href="style.css">
+  <script type="module" src="app.js"></script>
+</head>
+<body>
+  <main>
+    <header>
+      <h1>그만두면 얼마를 돌려받을까</h1>
+      <p>공식 기준으로 환불 금액을 계산하고, 업체에 보낼 문장을 만듭니다. 입력한 내용은 이 기기에서만 계산하고 어디에도 보내지 않습니다.</p>
+    </header>
+
+    <section class="examples" aria-labelledby="examples-title">
+      <h2 id="examples-title">예시로 먼저 보기</h2>
+      <p class="hint">상담 글을 AI가 읽어 칸을 채운 결과를 미리 만들어 두었습니다. 내 상황은 아래에서 직접 넣어 주세요.</p>
+      <div id="examples" class="shortcuts"></div>
+      <blockquote id="example-text" hidden></blockquote>
+    </section>
+
+    <form id="form" novalidate>
+      <fieldset class="types">
+        <legend>무엇을 그만두거나 취소하나요?</legend>
+        <div id="types" class="options"></div>
+      </fieldset>
+      <p id="scope" class="scope" hidden></p>
+      <div id="fields"></div>
+      <p id="form-error" class="error" role="alert" hidden></p>
+      <button id="submit" class="primary" hidden>계산하기</button>
+    </form>
+
+    <section id="result" aria-labelledby="result-title" hidden>
+      <h2 id="result-title" tabindex="-1"></h2>
+      <p id="amount" class="amount"></p>
+      <p id="summary"></p>
+      <p id="extra" class="extra" hidden></p>
+      <p class="caution">공식 기준으로 계산한 금액입니다. 계약서에 환불 조항이 따로 있으면 달라질 수 있습니다.</p>
+      <table>
+        <caption>계산 과정</caption>
+        <tbody id="steps"></tbody>
+      </table>
+      <p id="basis" class="basis"></p>
+
+      <table id="schedule" class="schedule" hidden>
+        <caption>언제 취소하느냐에 따른 환급액</caption>
+        <tbody id="schedule-rows"></tbody>
+      </table>
+
+      <div id="letter-box">
+        <h3><label for="letter">업체에 보낼 문장</label></h3>
+        <textarea id="letter" rows="14"></textarea>
+        <p class="hint">필요한 곳은 고친 뒤 보내세요.</p>
+        <div class="actions">
+          <button id="copy" type="button" class="primary">문장 복사</button>
+          <button id="share" type="button" class="secondary" hidden>문자·카톡으로 보내기</button>
+        </div>
+        <p id="copied" role="status"></p>
+      </div>
+      <p id="no-letter" hidden>계산한 환급액이 없어 보낼 문장을 만들지 않았습니다. 사정이 있다면 1372에 상담해 보세요.</p>
+
+      <h3>확인할 점</h3>
+      <ul id="notes"></ul>
+    </section>
+
+    <footer>
+      <p>이 계산은 법률 자문이 아닙니다. 업체와 의견이 다르거나 다친 사고, 천재지변, 감염병, 물건 구매처럼 여기서 다루지 않는 일은 <a href="tel:1372">1372 소비자상담센터</a>에 문의하세요.</p>
+    </footer>
+  </main>
+</body>
+</html>

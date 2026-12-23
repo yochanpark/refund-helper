@@ -1,0 +1,28 @@
+{
+  "source": "소비자24 분쟁조정 사례 (한국소비자원). 사례 번호와 금액만 옮겼다.",
+  "cases": [
+    { "id": "11941", "decided": 135000, "rule": "gym", "input": { "paid": 150000, "fault": "consumer", "unit": "period", "startDate": "2009-01-30", "endDate": "2009-04-29", "noticeDate": "2009-01-15" }, "note": "해지 통지일은 '1월 중순'으로만 적혀 있어 15일로 넣었다. 시작 전이면 결과가 같다." },
+    { "id": "13770", "decided": 72000, "rule": "gym", "input": { "paid": 165000, "fault": "consumer", "unit": "period", "startDate": "2018-07-17", "endDate": "2018-10-24", "noticeDate": "2018-08-31" }, "note": "시작일은 '100일 중 46일'에서 거꾸로 계산했다. 결정문의 계산식은 72,600원이고 결정 금액은 72,000원이다." },
+    { "id": "13848", "decided": 170400, "rule": "proRata", "input": { "paid": 426000, "fault": "consumer", "unit": "period", "used": 45, "total": 90 }, "note": "휴회 1개월을 인정한 45일 ÷ 90일을 그대로 넣었다. 날짜로는 계산하지 않았다." },
+    { "id": "13849", "decided": 128700, "rule": "yoga", "input": { "paid": 495000, "fault": "consumer", "unit": "count", "totalCount": 50, "usedCount": 32 } },
+    { "id": "13984", "decided": 114839, "rule": "gym", "input": { "paid": 168000, "fault": "business", "unit": "period", "startDate": "2024-03-04", "endDate": "2025-03-03", "noticeDate": "2024-08-02" } },
+    { "id": "11976", "decided": 128000, "rule": "proRata", "input": { "paid": 190000, "fault": "consumer", "unit": "period", "used": 20, "total": 89 }, "note": "이용을 미룬 기간을 뺀 20일 ÷ 89일을 그대로 넣었다." },
+    { "id": "12020", "decided": 504000, "rule": "gym", "input": { "paid": 560000, "fault": "consumer", "unit": "period", "startDate": "2009-09-01", "endDate": "2010-02-28", "noticeDate": "2009-08-27" } },
+    { "id": "12061", "decided": 321000, "rule": "proRata", "input": { "paid": 500000, "fault": "consumer", "unit": "period", "used": 31, "total": 121 }, "note": "결정문의 일수를 그대로 넣었다." },
+    { "id": "12200", "decided": 290000, "rule": "proRata", "input": { "paid": 450000, "fault": "consumer", "unit": "period", "used": 46, "total": 181 }, "note": "스쿼시. 결정문의 일수를 그대로 넣었다." },
+    { "id": "12225", "decided": 540000, "rule": "proRata", "input": { "paid": 600000, "fault": "consumer", "unit": "period", "used": 0, "total": 365 }, "note": "헬스장이 문을 열기 전 해약. 이용 0일이라 전체 일수는 결과와 상관없다." },
+    { "id": "12253", "decided": 468000, "rule": "proRata", "input": { "paid": 600000, "fault": "consumer", "unit": "period", "used": 22, "total": 184 }, "note": "결정문의 일수를 그대로 넣었다." },
+    { "id": "13305", "decided": 211000, "rule": "proRata", "input": { "paid": 270000, "fault": "consumer", "unit": "period", "used": 21, "total": 182 }, "note": "이용 정지 기간을 뺀 21일 ÷ 182일을 그대로 넣었다." },
+    { "id": "12107", "decided": 120000, "rule": "academy", "input": { "paid": 180000, "started": true, "months": 1, "monthTotal": 10, "monthElapsed": 1 } },
+    { "id": "12197", "decided": 260000, "rule": "academy", "input": { "paid": 520000, "started": true, "months": 2, "currentMonth": 1, "monthTotal": 2, "monthElapsed": 1 }, "note": "결정문에는 '첫달 교습시간의 1/2이 경과한 이후'라고만 있어 2회 중 1회로 넣었다." },
+    { "id": "11982", "decided": 500000, "rule": "lodging", "input": { "total": 1050000, "paid": 500000, "checkIn": "2009-04-03", "cancelDate": "2009-03-27" } },
+    { "id": "12024", "decided": 100000, "rule": "lodging", "input": { "total": 850000, "paid": 100000, "checkIn": "2009-09-25", "cancelDate": "2009-09-22" } },
+    { "id": "12314", "decided": 80000, "rule": "lodging", "input": { "total": 80000, "paid": 80000, "checkIn": "2011-11-05", "cancelDate": "2011-11-03" } },
+    { "id": "12571", "decided": 600000, "rule": "lodging", "input": { "total": 1200000, "paid": 600000, "checkIn": "2013-11-27", "cancelDate": "2013-11-19", "holidayEve": false }, "note": "전자상거래법의 청약철회도 함께 근거로 들었다." }
+  ],
+  "different": [
+    { "id": "13884", "decided": 386100, "rule": "yoga", "input": { "paid": 653400, "fault": "business", "unit": "count", "totalCount": 22, "usedCount": 9 }, "calculated": 451440, "reason": "업체 사정이지만 서로 양보해 위약금을 청구하지 않기로 조정했다. 위약금을 뺀 금액은 결정과 같다." },
+    { "id": "13342", "decided": 55000, "rule": "lodging", "input": { "total": 330000, "paid": 220000, "checkIn": "2017-12-08", "cancelDate": "2017-12-07" }, "calculated": 154000, "reason": "하루에 한 팀만 받는 펜션이라는 사정을 고려해 20%가 아니라 50%를 공제했다. 기준대로면 20% 공제라는 것은 결정문에도 적혀 있다." },
+    { "id": "12284", "decided": 90000, "rule": "lodging", "input": { "total": 100000, "paid": 100000, "checkIn": "2011-09-17", "cancelDate": "2011-09-16" }, "calculated": 80000, "reason": "토요일 숙박을 하루 전에 취소했다. 지금 기준의 비수기 주말은 20%인데 결정문은 10%로 계산했다. 주말을 따로 보지 않은 이유는 적혀 있지 않다. 이미 돌려준 50,000원을 뺀 40,000원 지급으로 결정했다." }
+  ]
+}

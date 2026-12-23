@@ -1,0 +1,1174 @@
+{
+ "summary": {
+  "model": "claude-sonnet-5-6",
+  "run": 1,
+  "set": "final",
+  "항목 정확도": "247/251",
+  "글 전체가 맞은 비율": "38/40",
+  "최종 금액": "24/26",
+  "빠진 것을 정확히 되물음": "8/8",
+  "다루지 않는 일을 가려냄": "6/6"
+ },
+ "results": [
+  {
+   "id": 21,
+   "want": {
+    "id": 21,
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 720000,
+     "unit": "period",
+     "startDate": "2026-09-14",
+     "endDate": "2027-09-13",
+     "noticeDate": "2027-01-10"
+    }
+   },
+   "got": {
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 720000,
+     "unit": "period",
+     "startDate": "2026-09-14",
+     "endDate": "2027-09-13",
+     "noticeDate": "2027-01-10"
+    },
+    "refund": 413261,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 22,
+   "want": {
+    "id": 22,
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 180000,
+     "unit": "period",
+     "startDate": "2027-01-02",
+     "endDate": "2027-04-01",
+     "noticeDate": "2026-12-27"
+    }
+   },
+   "got": {
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 180000,
+     "unit": "period",
+     "startDate": "2027-01-02",
+     "endDate": "2027-04-01",
+     "noticeDate": "2026-12-27"
+    },
+    "refund": 162000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 23,
+   "want": {
+    "id": 23,
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 660000,
+     "unit": "count",
+     "totalCount": 10,
+     "usedCount": 7
+    }
+   },
+   "got": {
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 660000,
+     "unit": "count",
+     "totalCount": 10,
+     "usedCount": 7
+    },
+    "refund": 132000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 24,
+   "want": {
+    "id": 24,
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 495000,
+     "unit": "period",
+     "startDate": "2026-08-01",
+     "endDate": "2027-07-31",
+     "noticeDate": "2026-11-18"
+    }
+   },
+   "got": {
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 495000,
+     "unit": "period",
+     "startDate": "2026-08-01",
+     "endDate": "2027-07-31",
+     "noticeDate": "2026-11-18"
+    },
+    "refund": 296322,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 25,
+   "want": {
+    "id": 25,
+    "type": "gym",
+    "status": "ask",
+    "input": {
+     "fault": "business",
+     "paid": 550000,
+     "unit": "period",
+     "noticeDate": "2026-11-05"
+    },
+    "missing": [
+     "startDate",
+     "endDate"
+    ]
+   },
+   "got": {
+    "type": "gym",
+    "status": "ask",
+    "input": {
+     "fault": "business",
+     "paid": 550000,
+     "unit": "period",
+     "noticeDate": "2026-11-05"
+    },
+    "missing": [
+     "startDate",
+     "endDate"
+    ]
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 26,
+   "want": {
+    "id": 26,
+    "type": "gym",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "paid": 360000,
+     "unit": "period",
+     "startDate": "2026-09-01",
+     "endDate": "2027-02-28"
+    },
+    "missing": [
+     "noticeDate"
+    ]
+   },
+   "got": {
+    "type": "gym",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "paid": 360000,
+     "unit": "period",
+     "startDate": "2026-09-01",
+     "endDate": "2027-02-28"
+    },
+    "missing": [
+     "noticeDate"
+    ]
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 27,
+   "want": {
+    "id": 27,
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 240000,
+     "unit": "period",
+     "startDate": "2026-10-05",
+     "endDate": "2027-02-04",
+     "noticeDate": "2026-12-02"
+    }
+   },
+   "got": {
+    "type": "gym",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 240000,
+     "unit": "period",
+     "startDate": "2026-10-05",
+     "endDate": "2027-02-04",
+     "noticeDate": "2026-12-02"
+    },
+    "refund": 100879,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 28,
+   "want": {
+    "id": 28,
+    "type": "gym",
+    "status": "out",
+    "out": "false_ad"
+   },
+   "got": {
+    "type": "gym",
+    "status": "out",
+    "out": "false_ad"
+   },
+   "wrong": [],
+   "keys": 2
+  },
+  {
+   "id": 29,
+   "want": {
+    "id": 29,
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 390000,
+     "unit": "period",
+     "startDate": "2026-10-12",
+     "endDate": "2027-01-11",
+     "noticeDate": "2026-11-30"
+    }
+   },
+   "got": {
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 390000,
+     "unit": "period",
+     "startDate": "2026-10-12",
+     "endDate": "2027-01-11",
+     "noticeDate": "2026-11-30"
+    },
+    "refund": 139044,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 30,
+   "want": {
+    "id": 30,
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 960000,
+     "unit": "count",
+     "totalCount": 24,
+     "usedCount": 10
+    }
+   },
+   "got": {
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 960000,
+     "unit": "count",
+     "totalCount": 24,
+     "usedCount": 10
+    },
+    "refund": 464000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 31,
+   "want": {
+    "id": 31,
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "business",
+     "paid": 480000,
+     "unit": "period",
+     "startDate": "2026-08-20",
+     "endDate": "2027-02-19",
+     "noticeDate": "2027-01-06"
+    }
+   },
+   "got": {
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "business",
+     "paid": 480000,
+     "unit": "period",
+     "startDate": "2026-08-20",
+     "endDate": "2027-02-19",
+     "noticeDate": "2027-01-06"
+    },
+    "refund": 162783,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 32,
+   "want": {
+    "id": 32,
+    "type": "yoga",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "paid": 700000,
+     "unit": "count",
+     "totalCount": 20
+    },
+    "missing": [
+     "usedCount"
+    ]
+   },
+   "got": {
+    "type": "yoga",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "paid": 700000,
+     "unit": "count",
+     "totalCount": 20
+    },
+    "missing": [
+     "usedCount"
+    ]
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 33,
+   "want": {
+    "id": 33,
+    "type": "yoga",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "unit": "count",
+     "totalCount": 15,
+     "usedCount": 4
+    },
+    "missing": [
+     "paid"
+    ]
+   },
+   "got": {
+    "type": "yoga",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "unit": "count",
+     "totalCount": 15,
+     "usedCount": 4
+    },
+    "missing": [
+     "paid"
+    ]
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 34,
+   "want": {
+    "id": 34,
+    "type": "yoga",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 1650000,
+     "unit": "count",
+     "totalCount": 50,
+     "usedCount": 18
+    }
+   },
+   "got": {
+    "type": "yoga",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "unit": "count",
+     "totalCount": 50,
+     "usedCount": 18
+    },
+    "missing": [
+     "paid"
+    ]
+   },
+   "wrong": [
+    "판단: ask (정답 calc)",
+    "paid: 없음 (정답 1650000)"
+   ],
+   "keys": 7
+  },
+  {
+   "id": 35,
+   "want": {
+    "id": 35,
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 130000,
+     "unit": "period",
+     "startDate": "2027-01-08",
+     "endDate": "2027-02-07",
+     "noticeDate": "2027-01-20"
+    }
+   },
+   "got": {
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 130000,
+     "unit": "period",
+     "startDate": "2027-01-08",
+     "endDate": "2027-02-07",
+     "noticeDate": "2027-01-20"
+    },
+    "refund": 62484,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 36,
+   "want": {
+    "id": 36,
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "business",
+     "paid": 80000,
+     "unit": "time",
+     "totalMinutes": 3000,
+     "usedMinutes": 840
+    }
+   },
+   "got": {
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "business",
+     "paid": 80000,
+     "unit": "time",
+     "totalMinutes": 3000,
+     "usedMinutes": 840
+    },
+    "refund": 65600,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 37,
+   "want": {
+    "id": 37,
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 260000,
+     "unit": "time",
+     "totalMinutes": 12000,
+     "usedMinutes": 2910
+    }
+   },
+   "got": {
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 260000,
+     "unit": "time",
+     "totalMinutes": 12000,
+     "usedMinutes": 2910
+    },
+    "refund": 170950,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 38,
+   "want": {
+    "id": 38,
+    "type": "studycafe",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "paid": 90000,
+     "unit": "time",
+     "usedMinutes": 1200
+    },
+    "missing": [
+     "totalMinutes"
+    ]
+   },
+   "got": {
+    "type": "studycafe",
+    "status": "ask",
+    "input": {
+     "fault": "consumer",
+     "paid": 90000,
+     "unit": "time",
+     "usedMinutes": 1200
+    },
+    "missing": [
+     "totalMinutes"
+    ]
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 39,
+   "want": {
+    "id": 39,
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 330000,
+     "unit": "period",
+     "startDate": "2026-11-15",
+     "endDate": "2027-02-12",
+     "noticeDate": "2026-12-31"
+    }
+   },
+   "got": {
+    "type": "studycafe",
+    "status": "calc",
+    "input": {
+     "fault": "consumer",
+     "paid": 330000,
+     "unit": "period",
+     "startDate": "2026-11-15",
+     "endDate": "2027-02-12",
+     "noticeDate": "2026-12-31"
+    },
+    "refund": 124667,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 40,
+   "want": {
+    "id": 40,
+    "type": "other",
+    "status": "out",
+    "out": "other"
+   },
+   "got": {
+    "type": "other",
+    "status": "out",
+    "out": "other"
+   },
+   "wrong": [],
+   "keys": 2
+  },
+  {
+   "id": 41,
+   "want": {
+    "id": 41,
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 480000,
+     "started": true,
+     "months": 1,
+     "monthTotal": 8,
+     "monthElapsed": 5
+    }
+   },
+   "got": {
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 480000,
+     "started": true,
+     "months": 1,
+     "monthTotal": 8,
+     "monthElapsed": 5
+    },
+    "refund": 0,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 42,
+   "want": {
+    "id": 42,
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 270000,
+     "started": true,
+     "months": 1,
+     "monthTotal": 9,
+     "monthElapsed": 3
+    }
+   },
+   "got": {
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 270000,
+     "started": true,
+     "months": 1,
+     "monthTotal": 9,
+     "monthElapsed": 3
+    },
+    "refund": 135000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 43,
+   "want": {
+    "id": 43,
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 900000,
+     "started": true,
+     "months": 1,
+     "monthTotal": 60,
+     "monthElapsed": 25
+    }
+   },
+   "got": {
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 900000,
+     "started": true,
+     "months": 1,
+     "monthTotal": 60,
+     "monthElapsed": 25
+    },
+    "refund": 450000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 44,
+   "want": {
+    "id": 44,
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 900000,
+     "started": true,
+     "months": 6,
+     "currentMonth": 4,
+     "monthTotal": 4,
+     "monthElapsed": 1
+    }
+   },
+   "got": {
+    "type": "academy",
+    "status": "calc",
+    "input": {
+     "paid": 900000,
+     "started": true,
+     "months": 6,
+     "currentMonth": 4,
+     "monthTotal": 4,
+     "monthElapsed": 1
+    },
+    "refund": 400000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 45,
+   "want": {
+    "id": 45,
+    "type": "academy",
+    "status": "ask",
+    "input": {
+     "paid": 600000,
+     "started": true,
+     "months": 3,
+     "currentMonth": 2
+    },
+    "missing": [
+     "monthTotal",
+     "monthElapsed"
+    ]
+   },
+   "got": {
+    "type": "academy",
+    "status": "ask",
+    "input": {
+     "paid": 600000,
+     "started": true,
+     "months": 3,
+     "currentMonth": 2
+    },
+    "missing": [
+     "monthTotal",
+     "monthElapsed"
+    ]
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 46,
+   "want": {
+    "id": 46,
+    "type": "academy",
+    "status": "out",
+    "out": "business"
+   },
+   "got": {
+    "type": "academy",
+    "status": "out",
+    "out": "business"
+   },
+   "wrong": [],
+   "keys": 2
+  },
+  {
+   "id": 47,
+   "want": {
+    "id": 47,
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 550000,
+     "paid": 550000,
+     "checkIn": "2026-08-07",
+     "cancelDate": "2026-08-04",
+     "within24h": false
+    }
+   },
+   "got": {
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 550000,
+     "paid": 550000,
+     "checkIn": "2026-08-07",
+     "cancelDate": "2026-08-04",
+     "within24h": false
+    },
+    "refund": 220000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 48,
+   "want": {
+    "id": 48,
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 280000,
+     "paid": 280000,
+     "checkIn": "2026-12-31",
+     "cancelDate": "2026-12-24",
+     "within24h": true
+    }
+   },
+   "got": {
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 280000,
+     "paid": 280000,
+     "checkIn": "2026-12-31",
+     "cancelDate": "2026-12-24",
+     "within24h": true
+    },
+    "refund": 280000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 49,
+   "want": {
+    "id": 49,
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 70000,
+     "paid": 70000,
+     "checkIn": "2026-11-11",
+     "cancelDate": "2026-11-11"
+    }
+   },
+   "got": {
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 70000,
+     "paid": 70000,
+     "checkIn": "2026-11-11",
+     "cancelDate": "2026-11-11"
+    },
+    "refund": 56000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 50,
+   "want": {
+    "id": 50,
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 200000,
+     "paid": 200000,
+     "checkIn": "2026-10-31",
+     "cancelDate": "2026-10-26",
+     "within24h": false,
+     "season": "peak"
+    }
+   },
+   "got": {
+    "type": "lodging",
+    "status": "ask",
+    "input": {
+     "paid": 200000,
+     "checkIn": "2026-10-31",
+     "cancelDate": "2026-10-26",
+     "season": "peak",
+     "within24h": false
+    },
+    "missing": [
+     "total"
+    ]
+   },
+   "wrong": [
+    "판단: ask (정답 calc)",
+    "total: 없음 (정답 200000)"
+   ],
+   "keys": 8
+  },
+  {
+   "id": 51,
+   "want": {
+    "id": 51,
+    "type": "lodging",
+    "status": "out",
+    "out": "disaster"
+   },
+   "got": {
+    "type": "lodging",
+    "status": "out",
+    "out": "disaster"
+   },
+   "wrong": [],
+   "keys": 2
+  },
+  {
+   "id": 52,
+   "want": {
+    "id": 52,
+    "type": "lodging",
+    "status": "ask",
+    "input": {
+     "total": 170000,
+     "paid": 50000,
+     "cancelDate": "2026-10-15"
+    },
+    "missing": [
+     "checkIn"
+    ]
+   },
+   "got": {
+    "type": "lodging",
+    "status": "ask",
+    "input": {
+     "total": 170000,
+     "paid": 50000,
+     "cancelDate": "2026-10-15"
+    },
+    "missing": [
+     "checkIn"
+    ]
+   },
+   "wrong": [],
+   "keys": 5
+  },
+  {
+   "id": 53,
+   "want": {
+    "id": 53,
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 98000,
+     "paid": 98000,
+     "checkIn": "2027-03-10",
+     "cancelDate": "2027-03-09"
+    }
+   },
+   "got": {
+    "type": "lodging",
+    "status": "calc",
+    "input": {
+     "total": 98000,
+     "paid": 98000,
+     "checkIn": "2027-03-10",
+     "cancelDate": "2027-03-09"
+    },
+    "refund": 88200,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 54,
+   "want": {
+    "id": 54,
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 32000000,
+     "deposit": 5000000,
+     "contractDate": "2026-06-27",
+     "weddingDate": "2027-03-13",
+     "noticeDate": "2027-01-30"
+    }
+   },
+   "got": {
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 32000000,
+     "deposit": 5000000,
+     "contractDate": "2026-06-27",
+     "weddingDate": "2027-03-13",
+     "noticeDate": "2027-01-30"
+    },
+    "refund": 0,
+    "extraDue": 1400000
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 55,
+   "want": {
+    "id": 55,
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 25000000,
+     "deposit": 4000000,
+     "contractDate": "2026-08-15",
+     "weddingDate": "2027-04-17",
+     "noticeDate": "2026-12-03"
+    }
+   },
+   "got": {
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 25000000,
+     "deposit": 4000000,
+     "contractDate": "2026-08-15",
+     "weddingDate": "2027-04-17",
+     "noticeDate": "2026-12-03"
+    },
+    "refund": 1500000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 7
+  },
+  {
+   "id": 56,
+   "want": {
+    "id": 56,
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 21000000,
+     "deposit": 2500000,
+     "contractDate": "2026-10-10",
+     "weddingDate": "2027-06-12",
+     "noticeDate": "2026-12-01",
+     "prepCost": 200000
+    }
+   },
+   "got": {
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 21000000,
+     "deposit": 2500000,
+     "contractDate": "2026-10-10",
+     "weddingDate": "2027-06-12",
+     "noticeDate": "2026-12-01",
+     "prepCost": 200000
+    },
+    "refund": 2300000,
+    "extraDue": 0
+   },
+   "wrong": [],
+   "keys": 8
+  },
+  {
+   "id": 57,
+   "want": {
+    "id": 57,
+    "type": "wedding",
+    "status": "ask",
+    "input": {
+     "total": 30000000,
+     "deposit": 3000000,
+     "weddingDate": "2027-05-01",
+     "noticeDate": "2026-12-18"
+    },
+    "missing": [
+     "contractDate"
+    ]
+   },
+   "got": {
+    "type": "wedding",
+    "status": "ask",
+    "input": {
+     "total": 30000000,
+     "deposit": 3000000,
+     "weddingDate": "2027-05-01",
+     "noticeDate": "2026-12-18"
+    },
+    "missing": [
+     "contractDate"
+    ]
+   },
+   "wrong": [],
+   "keys": 6
+  },
+  {
+   "id": 58,
+   "want": {
+    "id": 58,
+    "type": "wedding",
+    "status": "out",
+    "out": "infection"
+   },
+   "got": {
+    "type": "wedding",
+    "status": "out",
+    "out": "infection"
+   },
+   "wrong": [],
+   "keys": 2
+  },
+  {
+   "id": 59,
+   "want": {
+    "id": 59,
+    "type": "wedding",
+    "status": "out",
+    "out": "business"
+   },
+   "got": {
+    "type": "wedding",
+    "status": "out",
+    "out": "business"
+   },
+   "wrong": [],
+   "keys": 2
+  },
+  {
+   "id": 60,
+   "want": {
+    "id": 60,
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 12000000,
+     "deposit": 1000000,
+     "contractDate": "2026-11-01",
+     "weddingDate": "2027-01-16",
+     "noticeDate": "2026-12-22"
+    }
+   },
+   "got": {
+    "type": "wedding",
+    "status": "calc",
+    "input": {
+     "total": 12000000,
+     "deposit": 1000000,
+     "contractDate": "2026-11-01",
+     "weddingDate": "2027-01-16",
+     "noticeDate": "2026-12-22"
+    },
+    "refund": 0,
+    "extraDue": 3800000
+   },
+   "wrong": [],
+   "keys": 7
+  }
+ ]
+}
